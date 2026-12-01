@@ -4,6 +4,9 @@ from op3 import Speler
 def speel_week_3():
     print("Welkom bij hoger-lager: week4")
     naam = input("Wat is je naam? ")
+
+    if not naam:
+        naam = "Speler"
     speler = Speler(naam)
 
     while True:
@@ -24,7 +27,7 @@ def speel_week_3():
             keuze = input("Is de volgende kaart [H]oger of [L]ager? ").strip().upper()
 
             if keuze not in ["H", "L"]:
-                print("Ongeldige invoer! Typ 'H' voor hoger en 'L' voor lager.")
+                print("Ongeldige invoer! Typ 'H' voor hoger en 'L' voor lager. Alles moet voorgekouwd worden deze tijden he?")
                 continue
 
             volgende_kaart = deck.trek_kaart()
@@ -35,6 +38,7 @@ def speel_week_3():
             gelijk = volgende_kaart.waarde == huidige_kaart.waarde
 
             goed_geraden = False
+
             if gelijk:
                 print("Gelijkspel! Volgens mijn regels telt dit als goed.")
                 goed_geraden = True
@@ -42,7 +46,6 @@ def speel_week_3():
                 goed_geraden = True
             elif keuze == 'L' and lager:
                 goed_geraden = True
-
             if goed_geraden:
                 speler.verhoog_score()
                 print("\n Je hebt het goed!")
@@ -53,10 +56,14 @@ def speel_week_3():
                 print(f"\n je superduperlage score is: {speler.score}")
                 break
 
-        opnieuw = input("\nWil je nog een keer spelen? ([J]a / [N]ee): ").strip().upper()
+        while True:
+            opnieuw = input("\nWil je nog een keer verliezen? ([J]a / [N]ee): ").strip().upper()
+            if opnieuw in ["J", "N"]:
+                break
+            print("Ongeldige invoer kies: 'J' of 'N' bro is niet zo moeilijk")
         if opnieuw != 'J':
             print(
-                f"\ngecondoleerd met je verlies, {speler.naam}! zie je tot de volgende keer dat je PS5 word afgepakt.")
+                f"\nGecondoleerd met je verlies, {speler.naam}! Zie je tot de volgende keer dat je PS5 wordt afgepakt.")
             break
 if __name__ == "__main__":
     speel_week_3()
