@@ -19,7 +19,7 @@
 #EXTRAS
 #er komen geen crashes als er iets anders word ingevoerd dan (h) of (L)
 #en de vraag word opnieuw gevraagd dan
-#boer vrouw heer en Aas is 12 13 14 en 1
+#boer vrouw heer en Aas is 11 12 13 en 14
 #kaarten worden gesplits onder 4 kleuren en 14 getallen
 #er komt een funtie dat laat zien hoeveel kaarten er nog over zijn
 #speler kan zijn naam invoeren en zit na elke juiste gok zijn score wat hij tot nu toe heeft
