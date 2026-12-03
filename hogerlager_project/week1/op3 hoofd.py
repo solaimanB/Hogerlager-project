@@ -67,3 +67,5 @@ def speel_week_3():
             break
 if __name__ == "__main__":
     speel_week_3()
+
+#ik heb alles getest en ervoor gezord dat een lege invoer bij naam er voor zorgt voor dat je als naam 'speler' krijgt
