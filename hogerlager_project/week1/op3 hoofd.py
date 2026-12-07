@@ -73,3 +73,12 @@ if __name__ == "__main__":
     speel_week_3()
 
 #ik heb alles getest en ervoor gezord dat een lege invoer bij naam er voor zorgt voor dat je als naam 'speler' krijgt
+
+#Dit project vond ik ontzettend leuk het heeft me zeker uit gedaagd en mij veel laten leren
+#Ik vond de opbouw maken en het ervoor zorgen dat je kon kiezen tussen ja of nee
+#of hoger of lager makkelijk te doen de dingen kwa het importen was ook wel te doen en leuk
+#ik vond alles kwa de data base wel uitdagend en moeilijk te doen vooral omdat dit voor het eerst is dat ik
+#een database verbind met phyton maar het was wel veelmakkelijker te doen dan bij java
+#met de kennis die ik nu heb zou ik meer doen en minder perfectionistisch willen zijn
+#zodat ik eerst kan zien of de code uberhaupt werkt voordat ik heb super mooi probeer te maken
+#en pas bij het einde heel mooi gaan maken en ik koos phyton omdat dat wereldwijd denk ik wel veel meer word gebruikt.
