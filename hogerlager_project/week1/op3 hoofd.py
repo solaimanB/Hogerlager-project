@@ -1,5 +1,6 @@
 from op21 import Deck
 from op3 import Speler
+from database import sla_score_op, toon_top_5
 
 def speel_week_3():
     print("Welkom bij hoger-lager: week4")
@@ -54,6 +55,9 @@ def speel_week_3():
             else:
                 print("\n HAHAHAHA LOSERRRRRRR!")
                 print(f"\n je superduperlage score is: {speler.score}")
+
+                sla_score_op(speler.naam,speler.score)
+                toon_top_5()
                 break
 
         while True:
