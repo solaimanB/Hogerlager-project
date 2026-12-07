@@ -3,7 +3,7 @@ from op3 import Speler
 from database import sla_score_op, toon_top_5
 
 def speel_week_3():
-    print("Welkom bij hoger-lager: week4")
+    print("Welkom bij hoger-lager")
     naam = input("Wat is je naam? ")
 
     if not naam:

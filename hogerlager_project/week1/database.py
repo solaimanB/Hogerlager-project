@@ -34,15 +34,15 @@ def toon_top_5():
         cursor.execute(query)
         resultaten = cursor.fetchall()
 
-        print("\n" + "-"*46)
-        print("TOP 5 HIGHSCORES")
-        print("------------------------------------------")
+        print("\n----------------------------------------------")
+        print("              TOP 5 HIGHSCORES              ")
+        print("----------------------------------------------")
         if not resultaten:
             print("Nog geen highscores bekend, speel meer man.")
         else:
             for index, (naam, score, datum) in enumerate(resultaten, start=1):
                 print(f"{index}. {naam} - Score: {score} (op {datum})")
-        print("------------------------------------------""\n")
+        print("----------------------------------------------\n")
 
     except mysql.connector.Error as fout:
         print(f"Fout bij ophalen van highscores: {fout}")
